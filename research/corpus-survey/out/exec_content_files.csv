@@ -1,0 +1,124 @@
+corpus,file,exec_sites,breakdown
+Aeneas,Aeneas/Tactic/Conv/Bvify/Bvify.lean,35,elab=1 simproc=34
+Aeneas,Aeneas/Tactic/Solver/ScalarTac/ScalarTac.lean,32,elab=3 simproc=29
+Aeneas,Aeneas/Tactic/Step/Deprecated.lean,9,elab=2 initialize=7
+Aeneas,Aeneas/Tactic/Step/Init.lean,9,elab=3 initialize=6
+Aeneas,Aeneas/Extract/Extract.lean,6,initialize=6
+Aeneas,Aeneas/Tactic/Misc/Let/Let.lean,4,elab=4
+Aeneas,Aeneas/Tactic/Solver/ScalarDecrTac.lean,4,elab=4
+Aeneas,Aeneas/Tactic/Step/StepStar.lean,4,elab=4
+Aeneas,Aeneas/Tactic/Conv/ZModify/ZModify.lean,3,elab=1 simproc=2
+Aeneas,Aeneas/Tactic/Elab/TraitDefault/Init.lean,3,elab=1 initialize=2
+Aeneas,Aeneas/Tactic/Simproc/ReduceZMod/ReduceZMod.lean,3,simproc=3
+Aeneas,Aeneas/Tactic/Solver/ScalarTac/Init.lean,3,initialize=3
+Aeneas,Aeneas/Tactic/Step/DspecInduction.lean,3,elab=1 initialize=2
+Aeneas,Aeneas/Tactic/Step/Step.lean,3,elab=2 simproc=1
+Aeneas,Aeneas/Tactic/Step/Trace.lean,3,initialize=3
+Aeneas,Aeneas/Data/Discriminant.lean,2,initialize=2
+Aeneas,Aeneas/Std/Global.lean,2,initialize=2
+Aeneas,Aeneas/Std/Scalar/Elab.lean,2,initialize=2
+Aeneas,Aeneas/Std/WP.lean,2,macro_rules_proc=2
+Aeneas,Aeneas/Tactic/Simp/RingEqNF/Tactic.lean,2,simproc=2
+Aeneas,Aeneas/Tactic/Simproc/BvSimprocs.lean,2,simproc=2
+Aeneas,Aeneas/Tactic/Solver/BvTac/BvTac.lean,2,elab=2
+Aeneas,Aeneas/Tactic/Step/Tests/IntroOutputs.lean,2,run=2
+Aeneas,Aeneas/Tactic/Step/Tests/ParserErrors.lean,2,run=2
+Aeneas,Aeneas/Command/Decompose.lean,1,initialize=1
+Aeneas,Aeneas/Command/Decompose/TestsBig.lean,1,macro_proc=1
+Aeneas,Aeneas/Data/Tuples.lean,1,elab=1
+Aeneas,Aeneas/Std/Spec.lean,1,initialize=1
+Aeneas,Aeneas/Tactic/Conv/Bvify/Init.lean,1,initialize=1
+Aeneas,Aeneas/Tactic/Conv/Natify/Natify.lean,1,elab=1
+Aeneas,Aeneas/Tactic/Setup.lean,1,elab=1
+Aeneas,Aeneas/Tactic/Simp/SimpBoolProp/Init.lean,1,initialize=1
+Aeneas,Aeneas/Tactic/Simp/SimpBoolProp/SimpBoolProp.lean,1,simproc=1
+Aeneas,Aeneas/Tactic/Simp/SimpIfs/Init.lean,1,initialize=1
+Aeneas,Aeneas/Tactic/Simp/SimpIfs/SimpIfs.lean,1,elab=1
+Aeneas,Aeneas/Tactic/Simp/SimpLists/Init.lean,1,initialize=1
+Aeneas,Aeneas/Tactic/Simp/SimpLists/SimpLists.lean,1,elab=1
+Aeneas,Aeneas/Tactic/Simp/SimpListsScalar.lean,1,elab=1
+Aeneas,Aeneas/Tactic/Simp/SimpScalar/Init.lean,1,initialize=1
+Aeneas,Aeneas/Tactic/Simp/SimpScalar/Lemmas.lean,1,simproc=1
+Aeneas,Aeneas/Tactic/Simp/SimpScalar/SimpScalar.lean,1,elab=1
+Aeneas,Aeneas/Tactic/Simproc/ReduceFin/Init.lean,1,initialize=1
+Aeneas,Aeneas/Tactic/Simproc/ReduceFin/ReduceFin.lean,1,simproc=1
+Aeneas,Aeneas/Tactic/Simproc/ReduceNat.lean,1,simproc=1
+Aeneas,Aeneas/Tactic/Simproc/ReduceZMod/Init.lean,1,initialize=1
+Aeneas,Aeneas/Tactic/Solver/BvTac/Init.lean,1,initialize=1
+Aeneas,Aeneas/Tactic/Solver/Grind/Attribute.lean,1,macro_proc=1
+Aeneas,Aeneas/Tactic/Solver/Grind/Init.lean,1,elab=1
+Aeneas,Aeneas/Tactic/Step/InferPost.lean,1,elab=1
+Aeneas,Aeneas/Tactic/Step/Simp.lean,1,initialize=1
+Aeneas,Aeneas/Tactic/Step/StepArraySpec.lean,1,elab=1
+Aeneas,Aeneas/Tactic/Step/Tests/DischargeTactic.lean,1,elab=1
+Aeneas,Aeneas/Tactic/Step/Tests/DspecInduction.lean,1,elab=1
+Aeneas,Aeneas/Tactic/Step/Tests/IntroOutputsRecursion.lean,1,elab=1
+Cedar,Cedar/Thm/SymCC/Term/WF.lean,4,macro_proc=4
+Cedar,Cedar/Thm/SymCC/Term/Interpret/WF.lean,3,macro_proc=3
+Cedar,Cedar/Thm/SymCC/Data/LT.lean,1,macro_proc=1
+Cedar,Cedar/Thm/SymCC/Data/UUF.lean,1,macro_proc=1
+Cedar,Cedar/Thm/SymCC/Tactics.lean,1,elab=1
+CompPoly,CompPoly/Fields/PrattCertificate.lean,1,elab=1
+CompStark,CompStark/Poseidon2/Unrolled.lean,6,macro_proc=6
+CompStark,CompStark/Stark/ProgGen.lean,2,elab=2
+ConLeche,ConLeche/PinGen/Dump.lean,1,elab=1
+Cslib,Cslib/Foundations/Semantics/LTS/Notation.lean,2,elab=1 initialize=1
+Cslib,Cslib/Foundations/Relation/Attr.lean,1,initialize=1
+Init,Init/Tactics.lean,29,macro_proc=28 macro_rules_proc=1
+Init,Init/Simproc.lean,6,macro_rules_proc=6
+Init,Init/Notation.lean,4,macro_rules_proc=4
+Init,Init/TacticsExtra.lean,4,macro_rules_proc=4
+Init,Init/Meta.lean,3,macro_proc=3
+Init,Init/NotationExtra.lean,3,macro_rules_proc=3
+Init,Init/CbvSimproc.lean,2,macro_rules_proc=2
+Init,Init/Data/Format/Macro.lean,1,macro_rules_proc=1
+Init,Init/Data/List/Notation.lean,1,macro_rules_proc=1
+Init,Init/Data/Random.lean,1,initialize=1
+Init,Init/Data/SInt/Bitwise.lean,1,macro_proc=1
+Init,Init/Data/SInt/Lemmas.lean,1,macro_proc=1
+Init,Init/Data/ToString/Macro.lean,1,macro_rules_proc=1
+Init,Init/Data/UInt/Bitwise.lean,1,macro_proc=1
+Init,Init/Data/UInt/Lemmas.lean,1,macro_proc=1
+Init,Init/Ext.lean,1,macro_proc=1
+Init,Init/Grind/Propagator.lean,1,macro_rules_proc=1
+Mathlib,Mathlib/Geometry/Manifold/Notation.lean,21,elab=18 initialize=3
+Mathlib,Mathlib/RingTheory/Coalgebra/CoassocSimps.lean,8,simproc=8
+Mathlib,Mathlib/Algebra/BigOperators/Group/Finset/Defs.lean,2,macro_rules_proc=2
+Mathlib,Mathlib/Analysis/Real/Pi/Bounds.lean,2,elab=2
+Mathlib,Mathlib/Basic/Logic/Basic.lean,2,simproc=2
+Mathlib,Mathlib/Data/Fin/Tuple/Reflection.lean,2,simproc=2
+Mathlib,Mathlib/Data/UInt.lean,2,run=2
+Mathlib,Mathlib/Geometry/Manifold/MFDeriv/NormedSpace.lean,2,elab=2
+Mathlib,Mathlib/RingTheory/WittVector/IsPoly.lean,2,macro_rules_proc=1 elab=1
+Mathlib,Mathlib/Algebra/Algebra/Subalgebra/Lattice.lean,1,macro_rules_proc=1
+Mathlib,Mathlib/Algebra/BigOperators/Expect.lean,1,macro_rules_proc=1
+Mathlib,Mathlib/Analysis/InnerProductSpace/PiL2.lean,1,macro_rules_proc=1
+Mathlib,Mathlib/Basic/Complex/Basic.lean,1,simproc=1
+Mathlib,Mathlib/Basic/ExistsUnique.lean,1,macro_proc=1
+Mathlib,Mathlib/Basic/FunLike/Basic.lean,1,run=1
+Mathlib,Mathlib/CategoryTheory/Category/Basic.lean,1,elab=1
+Mathlib,Mathlib/CategoryTheory/ConcreteCategory/Notation.lean,1,elab=1
+Mathlib,Mathlib/Data/Fin/VecNotation.lean,1,simproc=1
+Mathlib,Mathlib/Data/Finsupp/Notation.lean,1,macro_rules_proc=1
+Mathlib,Mathlib/Data/Fintype/Sets.lean,1,elab=1
+Mathlib,Mathlib/Data/QPF/Multivariate/Constructions/Cofix.lean,1,elab=1
+Mathlib,Mathlib/Data/Quot.lean,1,run=1
+Mathlib,Mathlib/GroupTheory/GroupAction/DomAct/Basic.lean,1,run=1
+Mathlib,Mathlib/LinearAlgebra/Dual/Basis.lean,1,elab=1
+Mathlib,Mathlib/LinearAlgebra/Matrix/Notation.lean,1,macro_rules_proc=1
+Mathlib,Mathlib/LinearAlgebra/Multilinear/Basic.lean,1,elab=1
+Mathlib,Mathlib/Logic/Equiv/PartialEquiv.lean,1,elab=1
+Mathlib,Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean,1,elab=1
+Mathlib,Mathlib/Order/Filter/Defs.lean,1,elab=1
+Mathlib,Mathlib/RingTheory/WittVector/Basic.lean,1,elab=1
+Mathlib,Mathlib/RingTheory/WittVector/InitTail.lean,1,elab=1
+Mathlib-Archive,Counterexamples/ZeroDivisorsInAddMonoidAlgebras.lean,1,elab=1
+PFR,PFR/Tactic/RPowSimp.lean,1,elab=1
+PNT,PrimeNumberTheoremAnd/Tactic/Simprocs.lean,1,simproc=1
+SphereEversion,SphereEversion/Indexing.lean,1,run=1
+Std,Std/Tactic/Do/Syntax.lean,14,macro_proc=13 macro_rules_proc=1
+Std,Std/Internal/Order/Basic.lean,2,macro_proc=2
+Std,Std/Data/DHashMap/Internal/RawLemmas.lean,1,macro_rules_proc=1
+Std,Std/Data/DTreeMap/Internal/Lemmas.lean,1,macro_rules_proc=1
+Std,Std/Do/SPred/Notation.lean,1,macro_rules_proc=1
+Std,Std/Time/Notation.lean,1,macro_rules_proc=1

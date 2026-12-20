@@ -1,0 +1,165 @@
+group,kind,name,sites,files
+Mathlib,option,backward.isDefEq.respectTransparency,3746,1380
+Mathlib,option,backward.defeqAttrib.useBackward,2106,705
+Mathlib,option,backward.isDefEq.respectTransparency.types,2073,814
+Mathlib,option,doc.verso,1254,1254
+Mathlib,option,doc.verso.suggestions,1254,1254
+Mathlib,option,backward.privateInPublic,459,116
+Mathlib,option,backward.privateInPublic.warn,177,92
+Mathlib,option,linter.style.whitespace,111,72
+Mathlib,option,linter.deprecated,34,7
+Mathlib,option,linter.overlappingInstances,32,28
+Mathlib,option,linter.docPrime,29,17
+Mathlib,option,linter.unusedVariables,25,22
+Mathlib,option,quotPrecheck,22,17
+Mathlib,option,linter.checkUnivs,20,14
+Mathlib,option,linter.deprecated.deprecatedTarget,16,5
+Mathlib,option,linter.dupNamespace,16,11
+Mathlib,option,genSizeOfSpec,14,11
+Mathlib,option,backward.isDefEq.respectTransparency.instanceSearchTypes,13,9
+Mathlib,option,fun_prop.projDefaultTransparency,13,12
+Mathlib,option,backward.inferInstanceAs.wrap.instances,12,1
+Mathlib,option,linter.translate.warnInvalid,12,11
+Mathlib,option,linter.unusedSimpArgs,11,11
+Mathlib,option,mathlib.tactic.category.grind,9,9
+Mathlib,option,linter.translate.overwrite,9,6
+Mathlib,option,hygiene,7,6
+Mathlib,option,genInjectivity,7,6
+Mathlib,option,linter.unusedDecidableInType,5,5
+Mathlib,option,linter.unusedFintypeInType,4,3
+Mathlib,option,allowUnsafeReducibility,4,4
+Mathlib,option,Elab.async,4,2
+Mathlib,option,linter.tacticAnalysis.mergeWithGrind,3,3
+Mathlib,option,backward.inferInstanceAs.wrap.data,3,3
+Mathlib,option,warning.simp.otherHead,3,2
+Mathlib,option,warn.classDefReducibility,3,2
+Mathlib,option,linter.style.longLine,3,2
+Mathlib,option,synthInstance.checkSynthOrder,2,2
+Mathlib,option,linter.existingAttributeWarning,2,2
+Mathlib,option,warning.simp.varHead,2,1
+Mathlib,option,linter.style.longFile,2,2
+Mathlib,option,linter.style.emptyLine,2,1
+Mathlib,option,pp.proofs.withType,1,1
+Mathlib,option,linter.privateModule,1,1
+Mathlib,option,checkBinderAnnotations,1,1
+Mathlib,option,autoImplicit,1,1
+Mathlib,option,linter.concreteInstances,1,1
+Mathlib,option,linter.hashCommand,1,1
+Mathlib,option,synthInstance.maxHeartbeats,1,1
+Mathlib,option,linter.unusedTactic,1,1
+Mathlib,option,linter.style.nameCheck,1,1
+Mathlib,option,linter.unusedSectionVars,1,1
+Mathlib,option,linter.deprecatedCoercions,1,1
+Mathlib,scoped,local instance,760,
+Mathlib,scoped,local notation,524,
+Mathlib,scoped,local simp,314,
+Mathlib,scoped,scoped notation,181,
+Mathlib,scoped,scoped instance,160,
+Mathlib,scoped,scoped simp,63,
+Mathlib,scoped,local ext,61,
+Mathlib,scoped,local infixl,48,
+Mathlib,scoped,local implicit_reducible,42,
+Mathlib,scoped,scoped infixr,39,
+Mathlib,scoped,local macro,38,
+Mathlib,scoped,scoped infixl,31,
+Mathlib,scoped,local infixr,25,
+Mathlib,scoped,scoped macro,19,
+Mathlib,scoped,scoped prefix,19,
+Mathlib,scoped,local postfix,17,
+Mathlib,scoped,local grind,16,
+Mathlib,scoped,scoped syntax,16,
+Mathlib,scoped,local aesop,16,
+Mathlib,scoped,local prefix,13,
+Mathlib,scoped,local trans,10,
+Mathlib,scoped,scoped postfix,8,
+Mathlib,scoped,local push,8,
+Mathlib,scoped,scoped app_unexpander,7,
+Mathlib,scoped,scoped app_delab,6,
+Mathlib,scoped,local fun_prop,6,
+Mathlib,scoped,local syntax,5,
+Mathlib,scoped,scoped infix,4,
+Mathlib,scoped,local reducible,3,
+Mathlib,scoped,local infix,3,
+Mathlib,scoped,scoped delab,2,
+Mathlib,scoped,local irreducible,1,
+Mathlib,misc,open scoped,3695,
+users,option,maxRecDepth,464,69
+users,option,backward.isDefEq.respectTransparency,309,95
+users,option,maxHeartbeats,245,112
+users,option,backward.isDefEq.respectTransparency.types,227,86
+users,option,linter.unusedSimpArgs,49,31
+users,option,linter.style.nativeDecide,32,29
+users,option,linter.tacticAnalysis.verifyGrindOnly,29,21
+users,option,linter.unusedVariables,25,21
+users,option,hygiene,24,10
+users,option,linter.style.multiGoal,21,21
+users,option,linter.unusedDecidableInType,18,18
+users,option,experimental.vcgen,15,15
+users,option,linter.style.refine,14,14
+users,option,linter.flexible,14,12
+users,option,linter.style.emptyLine,13,13
+users,option,linter.style.longLine,13,13
+users,option,linter.style.show,13,13
+users,option,linter.style.whitespace,12,12
+users,option,linter.style.openClassical,12,12
+users,option,linter.style.cdot,12,12
+users,option,linter.style.induction,12,12
+users,option,linter.unusedFintypeInType,12,12
+users,option,lang.lemmaCmd,9,9
+users,option,autoImplicit,8,7
+users,option,quotPrecheck,6,3
+users,option,synthInstance.checkSynthOrder,6,3
+users,option,linter.constructorNameAsVariable,5,3
+users,option,linter.defProp,4,4
+users,option,allowUnsafeReducibility,4,4
+users,option,linter.unusedSectionVars,4,3
+users,option,exponentiation.threshold,4,4
+users,option,linter.dupNamespace,3,3
+users,option,linter.mathlibStandardSet,3,3
+users,option,relaxedAutoImplicit,3,3
+users,option,genInjectivity,2,2
+users,option,genSizeOfSpec,2,2
+users,option,linter.style.header,2,2
+users,option,backward.dsimp.useDefEqAttr,2,1
+users,option,linter.overlappingInstances,2,2
+users,option,linter.style.setOption,2,2
+users,option,linter.style.maxHeartbeats,2,2
+users,option,linter.unnecessarySimpa,2,2
+users,option,synthInstance.maxHeartbeats,2,2
+users,option,synthInstance.maxSize,2,2
+users,option,linter.all,1,1
+users,option,pp.proofs,1,1
+users,option,linter.checkUnivs,1,1
+users,option,linter.unusedVariables.funArgs,1,1
+users,option,linter.deprecated,1,1
+users,option,backward.defeqAttrib.useBackward,1,1
+users,option,linter.unusedTactic,1,1
+users,option,linter.unreachableTactic,1,1
+users,option,linter.unnecessarySeqFocus,1,1
+users,option,backward.isDefEq.respectTransparency.instanceSearchTypes,1,1
+users,option,linter.style.cases,1,1
+users,option,linter.style.longFile,1,1
+users,scoped,scoped grind,451,
+users,scoped,local notation,421,
+users,scoped,local instance,233,
+users,scoped,scoped notation,58,
+users,scoped,local macro,53,
+users,scoped,local grind,43,
+users,scoped,scoped instance,32,
+users,scoped,scoped syntax,27,
+users,scoped,scoped infixr,13,
+users,scoped,local irreducible,12,
+users,scoped,scoped infix,10,
+users,scoped,local syntax,7,
+users,scoped,scoped prefix,7,
+users,scoped,local simp,6,
+users,scoped,scoped membership,3,
+users,scoped,local gcongr,3,
+users,scoped,local reducible,3,
+users,scoped,local infixl,3,
+users,scoped,scoped infixl,2,
+users,scoped,scoped postfix,2,
+users,scoped,local norm_cast,1,
+users,scoped,local fun_prop,1,
+users,scoped,local implicit_reducible,1,
+users,misc,open scoped,2864,
