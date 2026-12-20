@@ -56,5 +56,5 @@ Lean 4 のソースを受け取り、宣言をエラボレートし、同梱し�
 
 - 以前の MoonBit 実装と調査は `~/wgkz/archive-Shomei/` にある。この仕様はそれを引き継がず、参考資料として扱う（D1）。
 - Leap の実測と Lean 実装群の性能調査は `~/wgkz/archive-Shomei/docs/research/lean-perf/` にある。
-- Leap の Rust 実装（`~/wgkz/leap/`、Apache-2.0）は、Shomei の器を一から書くうえで、単一化や型クラス解決などの互換規則の参照実装（ライセンスに従った部分的な移植を含む）として使う（D28）。
+- Leap の Rust 実装（`~/wgkz/leap/`、Apache-2.0）は、Shomei の器を一から書く一方で、単一化や型クラス解決などの互換規則の参照実装（ライセンスに従った部分的な移植を含む）として使う（D28）。
 - この仕様のために行った字句調査は [research/corpus-survey/](research/corpus-survey/) にある。

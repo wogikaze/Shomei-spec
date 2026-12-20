@@ -54,7 +54,7 @@ Lean 4.36.0、Leap 4.36-0.10、Mathlib のリビジョン `fc4f59e577fe` を使�
 
 ## 目標に向かっていることの確かめ方
 
-Mathlib をソースから処理できるのは、マイルストーンの最後に近い M5 である（[../roadmap/milestones.md](../roadmap/milestones.md)）。
+Mathlib をソースから処理できるのは、M6 の手前にあたる M5 である（[../roadmap/milestones.md](../roadmap/milestones.md)）。
 それまでは、同じ水準を別の形で測る。
 
 | 時期 | 測るもの | 1 分に相当する水準 |
